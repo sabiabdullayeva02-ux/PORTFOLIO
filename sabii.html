@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopper</title>
+    <style>
+        
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0%;
+            display: flex;
+            align-items: center;
+ justify-content: space-between;
+  padding: 60px;
+        }  
+        header {
+            background-color: #1abc9c;
+            padding: 15px 0;
+        }
+        
+        header nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+        header .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        
+        header .logo img {
+            height: 30px;
+        }
+        
+        header nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+        
+        header nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        
+        header nav ul li a:hover {
+            opacity: 0.8;
+        }
+        
+        header .auth a {
+            background-color: white;
+            color: #1abc9c;
+            padding: 10px 25px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        
+        header .auth a:hover {
+            opacity: 0.9;
+        }
+       .sabi{
+        background-color: blueviolet;
+       }
+       
+       .sabiniki{
+        background-color: #1abc9c;
+        border-radius: 15px;
+       }
+        .hero-content button {
+            background: #1abc9c;
+            color: #fff;
+            border: none;
+            padding: 14px 32px;
+            border-radius: 10px;
+            font-size: 15px;
+        }
+    .featured-content button {
+background: #1abc9c;
+            color: #fff;
+            border: none;
+            padding: 14px 32px;
+            border-radius: 10px;
+            font-size: 15px;
+
+    }
+    .top-sellers button{
+        background: #1abc9c;
+            color: #fff;
+            border: none;
+            padding: 14px 32px;
+            border-radius: 10px;
+            font-size: 15px;
+        
+    }
+    .sabimi{
+        text-align: center;
+    }
+
+        
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <img src="logo.png" alt="Shopper">
+                </div>
+                <ul>
+                    <li><a href="#">Features</a></li>
+                    <li><a href="#">Products</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">About</a></li>
+                </ul>
+                <div class="auth">
+                    <a href="#">Login or Sign up</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Discover Our Latest Products</h1>
+                <p>Lorem ipsum is a placeholder text commonly used to demonstrate the visual form of a product</p>
+                <button>by now</button>
+            </div>
+            <div class="hero-image">
+                <img src="header-headphone.png" alt="Headphones">
+            </div>
+        </div>
+    </section>
+
+    <section class="sabi">
+        <div class="container">
+            <div class="featured-image">
+                <img src="headphone-section-2.png" alt="Featured Product">
+            </div>
+            <div class="featured-content">
+                <h2>Our Featured Products</h2>
+                <p>Lorem ipsum is a placeholder text commonly used to demonstrate the visual form of a product</p>
+                <button>Add to cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="top-sellers">
+        <div class="sabimi">
+            <h2>Top Sellers</h2>
+            <div class="tabs">
+                <button class="sabiku">Top Picks</button>
+                <button class="sabiniki">Watches</button>
+            </div>
+            <div class="products">
+                <div class="product-card">
+                    <div class="product-image-1">
+                        <img src="headphone-top-1.png" alt="Boat Rockerz 333">
+                    </div>
+                    <h3>Boat Rockerz 333</h3>
+                    <p class="price">$20</p>
+                    <button>Add to cart</button>
+                </div>
+                <div class="product-card-">
+                    <div class="product-image-2">
+                        <img src="headphone-top-3.png" alt="Boat Kerz 234">
+                    </div>
+                    <h3>Boat Kerz 234</h3>
+                    <p class="price">$40</p>
+                    <button>Add to cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image-3">
+                        <img src="headphone-top-2.png" alt="Boat Rockerz 323">
+                    </div>
+                    <h3>Boat Rockerz 323</h3>
+                    <p class="price">$30</p>
+                    <button>Add to cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 All rights reserved. Quality sound — without wires.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
