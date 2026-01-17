@@ -84,8 +84,14 @@
 let qator = 5;
 for (let s = 1; s <= 5; s++) {
   let qator = "";
-  for (let b = 0; s <= b; b++) {
+  for (let b = 0; b <= s; b++) {
     qator += "*";
   }
   console.log(qator);
+}
+
+
+for (let index = 0; index < array.length; index++) {
+  const element = array[index];
+  
 }
